@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs Node.js 18 or later for the bundled script. Works without it, by reading the code.
 metadata:
   author: vibecoderschecklist.com
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Vibe coding checklist

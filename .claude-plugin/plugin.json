@@ -1,6 +1,6 @@
 {
   "name": "vibecoderschecklist",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pre-launch safety check for apps built with AI tools: leaked keys, env files, Supabase and Firebase rules, access control and payments. Runs on your computer.",
   "author": { "name": "Vibecoderschecklist", "url": "https://vibecoderschecklist.com" },
   "homepage": "https://vibecoderschecklist.com",

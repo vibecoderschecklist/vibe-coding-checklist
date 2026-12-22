@@ -3,8 +3,6 @@
 A free safety check for apps built with AI tools, to run before you launch. It works in Claude Code, Codex, Cursor and
 other tools that support [Agent Skills](https://agentskills.io).
 
-Ask your AI tool: **"Is my app ready to launch?"**
-
 It looks for:
 
 - secret keys written in your code
@@ -33,6 +31,14 @@ Claude Code, as a plugin:
 /plugin install vibecoderschecklist@vibecoderschecklist
 ```
 
+## Try it
+
+Open your project in your AI tool and ask, in your own words. For example:
+
+- **"Is my app ready to launch?"** The whole check, and a short list of what to fix first.
+- **"Did I leave any keys in my code?"** Where each key is, shortened, and how to replace it.
+- **"Can users see each other's data?"** Your Supabase or Firebase rules, and whether your server checks who is asking.
+
 ## Your keys stay out of the chat
 
 An AI tool that searches your code for keys puts them in the conversation, which goes to the company that runs the AI.
@@ -52,8 +58,13 @@ Supabase or Firebase dashboard, keys left in old commits, or known problems in t
 It also can't see your live site. For that, paste your address into
 [vibecoderschecklist.com](https://vibecoderschecklist.com), our free check from the outside. No account needed.
 
-## Something wrong?
+## If something goes wrong
 
-Open an issue with the finding's name (such as `rls_missing`) and what it got wrong. Please don't paste real keys.
+- **It says keys weren't checked.** The script needs [Node.js](https://nodejs.org) 18 or later. Install it and ask again.
+- **It says there's no git here.** It still checks your code, but it won't open any `.env` file, because it can't tell
+  which ones are private.
+- **It flagged something that's fine**, or missed something: open an issue with the finding's name (such as
+  `rls_missing`) and what it got wrong. Please don't paste real keys.
+- **A security problem in the skill itself**, or anything private: email hello@vibecoderschecklist.com.
 
 MIT licence. Vibecoderschecklist is independent, and not made by or connected to the companies named here.
