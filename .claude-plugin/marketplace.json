@@ -1,0 +1,12 @@
+{
+  "name": "vibecoderschecklist",
+  "description": "The vibe coding checklist, from vibecoderschecklist.com",
+  "owner": { "name": "Vibecoderschecklist", "url": "https://vibecoderschecklist.com" },
+  "plugins": [
+    {
+      "name": "vibecoderschecklist",
+      "source": "./",
+      "description": "Pre-launch safety check for apps built with AI tools. Runs on your computer."
+    }
+  ]
+}
