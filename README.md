@@ -1,7 +1,7 @@
 # Vibe coding checklist
 
-A free safety check for apps built with AI tools, to run before you launch. It works in Claude Code, Codex, Cursor and
-other tools that support [Agent Skills](https://agentskills.io).
+A free safety check for apps built with AI tools, to run before you launch. Tested in Claude Code.
+It uses the open [Agent Skills](https://agentskills.io) format, so other tools can install it too.
 
 It looks for:
 
